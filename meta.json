@@ -1,0 +1,66 @@
+{
+ "id": "w239",
+ "repo": "gyososhoshichizetsushijiku",
+ "repository": "https://github.com/boku-kai/gyososhoshichizetsushijiku",
+ "title": "行草書七絶詩軸",
+ "writer": "倪元璐",
+ "script": "行草書",
+ "era": "明",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%98%8E_%E5%80%AA%E5%85%83%E7%92%90_%E8%A1%8C%E8%8D%89%E6%9B%B8%E4%B8%83%E7%B5%95%E8%A9%A9_%E8%BB%B8-Calligraphy_MET_1989_363_122_O.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E6%98%8E_%E5%80%AA%E5%85%83%E7%92%90_%E8%A1%8C%E8%8D%89%E6%9B%B8%E4%B8%83%E7%B5%95%E8%A9%A9_%E8%BB%B8-Calligraphy_MET_1989_363_122_O.jpg",
+   "width": 1044,
+   "height": 2216,
+   "license": "CC0",
+   "artist": "Ni Yuanlu",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "China; Hanging scroll; Calligraphy",
+   "date": ""
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%98%8E_%E5%80%AA%E5%85%83%E7%92%90_%E8%A1%8C%E8%8D%89%E6%9B%B8%E4%B8%83%E7%B5%95%E8%A9%A9_%E8%BB%B8-Calligraphy_MET_1989_363_122_mtg.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/e/ea/%E6%98%8E_%E5%80%AA%E5%85%83%E7%92%90_%E8%A1%8C%E8%8D%89%E6%9B%B8%E4%B8%83%E7%B5%95%E8%A9%A9_%E8%BB%B8-Calligraphy_MET_1989_363_122_mtg.jpg",
+   "width": 761,
+   "height": 2236,
+   "license": "CC0",
+   "artist": "Ni Yuanlu",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "China; Hanging scroll; Calligraphy",
+   "date": ""
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w239",
+   "title": "行草書七絶詩軸 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%98%8E_%E5%80%AA%E5%85%83%E7%92%90_%E8%A1%8C%E8%8D%89%E6%9B%B8%E4%B8%83%E7%B5%95%E8%A9%A9_%E8%BB%B8-Calligraphy_MET_1989_363_122_O.jpg",
+   "credit": "Wikimedia Commons 「明 倪元璐 行草書七絕詩 軸-Calligraphy MET 1989 363 122 O.jpg」 Ni Yuanlu / CC0",
+   "frames": [
+    {
+     "file": "books/cm-w239/images/001.jpg",
+     "thumb": "books/cm-w239/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 1044,
+     "height": 2216,
+     "rect": [
+      40,
+      30,
+      965,
+      2170
+     ]
+    }
+   ]
+  }
+ ]
+}
